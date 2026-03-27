@@ -1,1 +1,1 @@
-git training session
+git training session. This is the updated branch.
